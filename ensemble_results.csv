@@ -1,0 +1,2 @@
+Model,Weights,GFLOPS_512,Params,Clean_IoU,Clean_Dice,Clean_Precision,Clean_Recall,Clean_Accuracy,Clean_Area_MAE_km2,Combined_IoU,Combined_Dice,Combined_Precision,Combined_Recall,Combined_Accuracy
+weighted_specialist_ensemble,"[0.3, 0.4, 0.05, 0.25]",612.452G,106.821M,0.7536,0.8595,0.9205,0.8061,0.9776,0.3465,0.6156,0.762,0.8411,0.6966,0.9285
